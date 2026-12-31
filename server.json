@@ -3,7 +3,7 @@
   "name": "io.mcplibrary/mcp-library",
   "title": "MCP Library",
   "description": "Submit your MCP servers, clients and skills to MCP Library and edit their pages in 15 languages.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://www.mcplibrary.io/en/connect",
   "remotes": [
     {

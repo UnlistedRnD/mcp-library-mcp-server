@@ -190,7 +190,7 @@ The server cannot pay, delete, withdraw or hand over a listing, change your emai
 
 - [MCP Library website](https://www.mcplibrary.io/en)
 - [Connection guide](https://www.mcplibrary.io/en/connect)
-- [Entry in the official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/io.mcplibrary%2Fmcp-library/versions/1.1.0)
+- [Entry in the official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/io.mcplibrary%2Fmcp-library/versions/1.1.1)
 - [Privacy policy](https://www.mcplibrary.io/en/privacy)
 - [Terms](https://www.mcplibrary.io/en/terms)
 - Support: [hello@mcplibrary.io](mailto:hello@mcplibrary.io) or the [contact page](https://www.mcplibrary.io/en/contact)

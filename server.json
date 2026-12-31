@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.mcplibrary/mcp-library",
+  "title": "MCP Library",
+  "description": "Submit your MCP servers, clients and skills to MCP Library and edit their pages in 15 languages.",
+  "version": "1.1.0",
+  "websiteUrl": "https://www.mcplibrary.io/en/connect",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.mcplibrary.io/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/UnlistedRnD/mcp-library-mcp-server",
+    "source": "github"
+  }
+}
